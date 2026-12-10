@@ -1,0 +1,18 @@
+# Private gitleaks rules: copy to .gitleaks.private.toml (git-ignored) and
+# replace the examples with the names to keep out of the published notes.
+# The pre-commit hook "gitleaks-private" checks against this file and the
+# public rules in .gitleaks.toml.
+
+[extend]
+path = ".gitleaks.toml"
+
+[[rules]]
+id = "my-username"
+description = "My user name"
+regex = '''(?i)\b(?:<username>)\b'''
+
+[[rules]]
+id = "my-hostnames"
+description = "Host names, short or fully qualified: desktop, laptop, cluster nodes"
+# Alternatives separated by "|"; patterns work, e.g. "osdnode\d+".
+regex = '''(?i)\b(?:<desktop>|<laptop>|<osd-host-prefix>\d+)\b'''

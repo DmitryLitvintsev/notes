@@ -1,0 +1,8 @@
+# MkDocs build output
+/site/
+
+# Private gitleaks rules (contain the names they protect)
+/.gitleaks.private.toml
+
+# Drafts and raw notes that must not be published
+/private/

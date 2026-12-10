@@ -1,0 +1,45 @@
+site_name: Dmitry Litvintsev's notes
+site_description: Notes on dCache, Ceph and storage
+# Fill in once the GitHub repository exists, e.g.
+#   site_url: https://<github-account>.github.io/notes/
+#   repo_url: https://github.com/<github-account>/notes
+# site_url:
+# repo_url:
+
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Ceph:
+      - OSDs, hosts and disks of a pool: ceph/pool-osds-and-disks.md
