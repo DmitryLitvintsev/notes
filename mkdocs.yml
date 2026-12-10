@@ -1,10 +1,7 @@
 site_name: Dmitry Litvintsev's notes
 site_description: Notes on dCache, Ceph and storage
-# Fill in once the GitHub repository exists, e.g.
-#   site_url: https://<github-account>.github.io/notes/
-#   repo_url: https://github.com/<github-account>/notes
-# site_url:
-# repo_url:
+site_url: https://dmitrylitvintsev.github.io/notes/
+repo_url: https://github.com/DmitryLitvintsev/notes
 
 docs_dir: docs
 
